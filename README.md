@@ -150,4 +150,4 @@ HEALTHCHECK · DL23 deprecated MAINTAINER · DL24 multi-stage without
 
 ## License
 
-MIT — original work, written for the daily-build series.
+MIT — see [LICENSE](LICENSE). Original work, written for the daily-build series.
